@@ -1,8 +1,8 @@
 ## Docker compose
 
-docker-compose -f server-compose.yml up -d
+Runnig server: `docker-compose up server`
 
-docker-compose -f agent-compose.yml up -d
+Runnig agent: `docker-compose up agent`
 
 ## Docker
 
